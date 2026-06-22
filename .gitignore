@@ -1,0 +1,14 @@
+# Generated outputs
+crestereo_depth_*.npy
+crestereo_disp_*.png
+crestereo_left_*.png
+
+# Model weights
+models/
+
+# Python
+__pycache__/
+*.pyc
+
+# Misc
+*.engine
